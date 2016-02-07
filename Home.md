@@ -1,4 +1,4 @@
-# List of menu and contextual actions by screen
+# Actions and icons
 
 ## Floating action button
 
@@ -38,6 +38,11 @@
 * ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_close_clear_cancel.png?raw=true) **Cancel** Marks an instance of a plan as canceled, i.e. no transaction will be created on the given date
 * ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_revert.png?raw=true) **Reset** Deletes a transaction, if one exists for the given plan instance, or removes the canceled flag, if set
 
+### Plan instance status icons
+
+* ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_stat_applied.png?raw=true) **Applied** A transaction has been created for the plan instance
+* ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_stat_cancelled.png?raw=true) **Cancelled** The instance has been flagged as cancelled
+* ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_stat_open.png?raw=true) **Open** No transaction has been created for the plan instance
 
 ## Categories
 
@@ -81,5 +86,20 @@
 * (No icon) **Set sort key** Define sort position
 * (checkable) **Exclude from totals** If checked, account is not included in aggregated totals displayed in navigation drawer
 
+## Home screen shortcuts
 
+* [Layer-list](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable/shortcut_create_split_icon.xml) of (dark background) and ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi-v11/ic_menu_split.png?raw=true) **New split transaction**
+* [Layer-list](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable/shortcut_create_transaction_icon.xml) of (dark background) and ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_add.png?raw=true) **New transaction**
+* [Layer-list](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable/shortcut_create_transfer_icon.xml) of (dark background) and ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi-v11/ic_menu_forward.png?raw=true) **New transfer**
+
+
+## Button icons
+
+* ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_action_browse_dark.png?raw=true) (dark) and  ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_action_browse_light.png?raw=true) (light) **Browse for folder** Opens folder selection screen
+* ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_action_calc_dark.png?raw=true) (dark) and  ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_action_calc_light.png?raw=true) (light) **Calculator** Opens calculator
+
+## Notification icon
+
+* ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_home_dark.png?raw=true) Used for error notification from auto backup
+* ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_home_dark.png?raw=true) Used for feedback from automatic insertion of plan instances
 
