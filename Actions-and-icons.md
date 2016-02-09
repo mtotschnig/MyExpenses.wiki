@@ -1,5 +1,3 @@
-# Actions and icons
-
 ## Floating action button
 
 * ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_add_white.png?raw=true) **+** Add new object
