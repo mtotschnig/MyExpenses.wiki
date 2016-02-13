@@ -38,7 +38,7 @@
 
 ### Plan instance status icons
 
-* ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpiic_stat_applied.png?raw=true) **Applied** A transaction has been created for the plan instance
+* ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_stat_applied.png?raw=true) **Applied** A transaction has been created for the plan instance
 * ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_stat_cancelled.png?raw=true) **Cancelled** The instance has been flagged as cancelled
 * ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_stat_open.png?raw=true) **Open** No transaction has been created for the plan instance
 
