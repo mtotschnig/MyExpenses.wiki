@@ -47,7 +47,7 @@
 ### Menu
 
 * ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_upload.png?raw=true) **Setup default categories** Populates the category list with a default set defined by the app
-* ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_menu_download.png?raw=true) **Export to QIF** Exports the categories to a file in QIF format
+* ![] 180% rotate of (https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_upload.png?raw=true) **Export to QIF** Exports the categories to a file in QIF format
 
 ### Contextual menu
 
