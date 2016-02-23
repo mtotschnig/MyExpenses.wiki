@@ -6,7 +6,8 @@
 
 * ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_save.png?raw=true) **Save**
 * ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_edit.png?raw=true) **Edit**
-* ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_delete.png?raw=true) **Delete**
+* ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_delete.png?raw=true) **Delete***
+ ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_add.png?raw=true) **Add new object**
 
 ## Transaction list
 
