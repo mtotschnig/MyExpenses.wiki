@@ -7,7 +7,8 @@
 * ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_save.png?raw=true) **Save**
 * ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_edit.png?raw=true) **Edit**
 * ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_delete.png?raw=true) **Delete***
- ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_add.png?raw=true) **Add new object**
+* ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_add.png?raw=true) **Add new object**
+* ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_sort_by_size.png?raw=true) **Sort** 
 
 ## Transaction list
 
@@ -18,7 +19,7 @@
 * ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_today.png?raw=true) **Distribution** Shows the distribution per category for different periods (days, weeks, months, years) or total. Uses side by side a list view and a pie chart.
 * ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_revert.png?raw=true) **Export and reset** Allows to export to QIF or CSV and optionally delete the exported the data
 * ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_action_balance.png?raw=true) **Balance** Reconcile with bank statement (http://code.gnucash.org/docs/C/gnucash-guide/txns-reconcile1.html)
-* ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_sort_by_size.png?raw=true) **Grouping** Allows to group the list by day, week, month, year
+* ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_action_group_dark.png?raw=true) **Grouping** Allows to group the list by day, week, month, year
 * ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/print_icon.png?raw=true) **Print** Exports the current visible list to a PDF file
 
 ### Contextual menu
@@ -72,7 +73,6 @@
 
 ## Folder selection screen
 
-* ![](https://github.com/android/platform_frameworks_base/blob/master/core/res/res/drawable-mdpi/ic_menu_add.png?raw=true) **New folder** Create new folder
 * ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_menu_goto.png?raw=true) **Select this folder**
 * ![](https://github.com/mtotschnig/MyExpenses/blob/master/myExpenses/src/main/res/drawable-mdpi/ic_action_up.png?raw=true) **Up** Navigate one level up
 
