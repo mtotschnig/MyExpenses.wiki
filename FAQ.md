@@ -1,1 +1,1 @@
-* [Data](FAQ:%20Data)
+* [Data](FAQ%3A-Data)
