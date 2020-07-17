@@ -3,3 +3,5 @@
 * [Reconciliation](FAQ%3A-Reconciliation)
 * [Synchronization](FAQ%3A-Synchronization)
 * [Templates and plans](FAQ%3A-Templates-and-plans)
+* [Import/Export](FAQ%3A-Import-Export)
+* [UI](FAQ%3A-UI)
