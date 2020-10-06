@@ -5,3 +5,4 @@
 * [Templates and plans](FAQ%3A-Templates-and-plans)
 * [Import/Export](FAQ%3A-Import-Export)
 * [UI](FAQ%3A-UI)
+* [OCR](FAQ%3A-OCR)
