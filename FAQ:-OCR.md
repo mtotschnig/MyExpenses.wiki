@@ -1,4 +1,4 @@
 ## How to use the Scan review feature?
 
 The version distributed on Play Store uses a dynamic feature module for this feature, that is based on text recognition functionality provided by Google's Mlkit library. This solution is not available on the version distributed on F-Droid, because dynamic feature distribution is not provided by F-Droid and because Mlkit is not free software.
-In the future, we plan to implement the same feature based on the free Tesseract library. In the mean time, you can install a small OCR helper application using Mlkit that provides the text recognition capability to My Expenses: It can be downloaded [here](https://github.com/mtotschnig/OCR/releases/download/1/app-release.apk)
+In the future, we plan to implement the same feature based on the free Tesseract library. In the mean time, you can install a small OCR helper application using Mlkit that provides the text recognition capability to My Expenses: It can be downloaded [here](https://github.com/mtotschnig/OCR/releases/download/1/app-release.apk).
