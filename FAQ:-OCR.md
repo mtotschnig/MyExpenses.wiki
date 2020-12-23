@@ -1,4 +1,5 @@
 ## How to use the Scan receipt feature?
 
-The version distributed on Play Store uses a dynamic feature module for this feature, that is based on text recognition functionality provided by Google's Mlkit library. This solution is not available on the version distributed on F-Droid, because dynamic feature distribution is not provided by F-Droid and because Mlkit is not free software.
-In the future, we plan to implement the same feature based on the free Tesseract library. In the mean time, you can install a small [OCR helper application](https://github.com/mtotschnig/OCR) using Mlkit that provides the text recognition capability to My Expenses: It can be downloaded [here](https://github.com/mtotschnig/OCR/releases/download/1/app-release.apk).
+The version distributed on Play Store makes use of dynamic feature modules, i.e. the code needed for this feature is downloaded on demand.
+
+This solution is not available on the version distributed on F-Droid, because dynamic feature distribution is not provided by F-Droid. Therefore text recognition capability is provided by an [OCR helper application](https://github.com/mtotschnig/OCR). This helper is available in two variants, one based on Ml Kit (proprietary), the other based on Tesseract (OpenSource). The Tesseract variant can be installed from F-Droid(https://f-droid.org/packages/org.totschnig.ocr.tesseract/), the Ml-Kit variant can be found on the project's release page on [Github](https://github.com/mtotschnig/OCR/releases/).
