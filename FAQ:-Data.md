@@ -2,7 +2,10 @@
 
 1. On the old device, open the app, from the menu select Settings, and then select Backup.
 1. This will create a ZIP archive, that you need to copy to the new device.
-1. On the new device, open the app, from the menu select Settings, then select Restore (ZIP). Select the file, and confirm.
+1. On the new device, open the app. The Restore functionality can be called
+    1. either from the onboarding screen (on the third page with title "Let us set up your first account", in the bottom left corner, there is an icon representing a user, that opens a menu with entry "Restore local backup file").
+    1. or, after having finished onboarding, from the menu select Settings, then select Restore (ZIP).
+1. Select the file, and confirm.
 
 ## <a name="q2"></a>How do I delete app data? After uninstalling and re-installing the app, data seems automatically restored?
 
