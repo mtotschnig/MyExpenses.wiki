@@ -4,7 +4,7 @@ Yes, in the settings, activate Share export file and leave Upload URL empty. Aft
 
 ## How do I import categories in batch?
 
-My Expenses can import your categories from your Grisbi file. Store this file as grisbi.xml in a folder myexpenses in the root of your SD card and call Import from Grisbi from the Settings screen. You can also import the parties (payers and payees) stored in this file. When you choose your custom file as import source, you can decide to import both parties and categories, or only categories. Parties will be used for the autocomplete function of the payer/payee field in the transaction form. If you create an XML file on your own, respect the following structure:
+My Expenses can import your categories from your Grisbi file (from Settings -> Import -> Import from Grisbi). You can also import the parties (payers and payees) stored in this file. When you choose your custom file as import source, you can decide to import both parties and categories, or only categories. Parties will be used for the autocomplete function of the payer/payee field in the transaction form. If you create an XML file on your own, respect the following structure:
 ```
 <root>
   <Category Nb="1" Na="Main category A" />
