@@ -4,7 +4,7 @@ Payment methods are defined for account types. By default, there are no payment 
 
 ## How do I add a shortcut for creating transactions to the home screen?
 
-Long-tap the app icon on the the device home screen (https://mastodon.social/web/@myexpenses/107281892391990446)
+Long-tap the app icon on the the device home screen (https://mastodon.social/web/@myexpenses/107305259148962685)
 
 ## How do I create a transfer between two accounts?
 
