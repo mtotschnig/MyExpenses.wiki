@@ -1,8 +1,8 @@
 ## I bought the licence key for the version distributed on Play Store, is it transferable to the version distributed on F-Droid (or the other way round)?
 
 Unfortunately, generally, it is not, for the following reasons:
-* Play Store does not allow to use payment mechanisms outside its own for selling premium functionality. Thus transferring the key from F-Droid to Play Store would infringe on its policy.
-* While Play Store takes 30% of the price, the key handling for the F-Droid version implies considerable overhead. Thus transferring the key from Play Store to F-Droid would infringe on our sustainability.
+* Play Store does not allow to use payment mechanisms outside its own for selling premium functionality. Thus allowing to activate the key from F-Droid on a version downloaded from Play Store would infringe on its policy.
+* The key purchased on the Play Store version is handled by Google's Play Services and apps need to uses Google's proprietary library in order to interact with it. This library cannot be used on the version distributed on F-Droid. Even if it could, it would  not work, since it only recognizes purchases, it the app is downloaded from Play Store.
 
 ## Why is feature X (history chart, budgeting) only available as part of the subscription?
 
