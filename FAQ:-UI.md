@@ -11,3 +11,9 @@ Long-tap the app icon on the the device home screen (https://mastodon.social/web
 There are two ways (https://mastodon.social/web/@myexpenses/107305245093266551) : 
 1. Long-tap on the + icon on the app's main screen, and select "New transfer"
 1. On the transaction form, use the dropdown menu in the action bar to change from "New transaction" to "New transfer".
+
+## How do I create a split transaction?
+
+There are two ways (https://mastodon.social/web/@myexpenses/108157424062320322) :
+1. Long-tap on the + icon on the app's main screen, and select "New split"
+1. On the transaction form, use the dropdown menu in the action bar to change from "New transaction" to "New split".
