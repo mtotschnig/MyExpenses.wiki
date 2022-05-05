@@ -17,3 +17,11 @@ If you only want to delete one or a few accounts in My Expenses, you can do so f
 On the one hand, if the app is installed from Play Store, you can opt in to Google's feature of backing up app data. My Expenses does cooperate with this feature. But neither the app, nor you have any control on the schedule, and there is no obvious way of checking that the backup works correctly.
 
 On the other hand, My Expenses has its own auto-backup mechanism, which can store the backup files on a cloud storage. First you need to add a synchronization backend (You do not need to select any of your accounts for synchronization). Then on the screen where you activate auto-backup, you select the synchronization backend. The following video illustrates the setup: https://www.facebook.com/MyExpenses/videos/1884000248528111/
+
+## What are the different share options?
+
+If you activate the option "Share exports and backups", you have the following options for setting "Upload URL":
+* If it is empty, each time you create an export or backup, the system will prompt you to select an app which will receive the file.
+* A mailto link (e.g. "mailto:john@my.example.com) will create a message in your email client with the given recipient, and the file as an attachment.
+* An ftp link (e.g. "ftp://login:password@my.example.org:port/my/directory/") will be handled by [SendWithFTP](https://f-droid.org/de/packages/org.totschnig.sendwithftp/) if installed on the device.
+* Since version 3.3.9, you can also use an http(s) URL representing a resource which allows PUT requests, for example a WebDAV collection URL.
