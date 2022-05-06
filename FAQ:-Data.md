@@ -24,4 +24,4 @@ If you activate the option "Share exports and backups", you have the following o
 * If it is empty, each time you create an export or backup, the system will prompt you to select an app which will receive the file.
 * A mailto link (e.g. "mailto:john@my.example.com) will create a message in your email client with the given recipient, and the file as an attachment.
 * An ftp link (e.g. "ftp://login:password@my.example.org:port/my/directory/") will be handled by [SendWithFTP](https://f-droid.org/de/packages/org.totschnig.sendwithftp/) if installed on the device.
-* Since version 3.3.9, you can also use an http(s) URL representing a resource which allows PUT requests, for example a WebDAV collection URL.
+* Since version 3.3.9, you can also use an http(s) URL representing a resource which allows PUT requests, for example a WebDAV collection URL. Username and password can also be provided as part of the URL as shown in the ftp URL example. 
