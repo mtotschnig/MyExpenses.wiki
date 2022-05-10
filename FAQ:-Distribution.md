@@ -1,4 +1,4 @@
-## After installing an update from Play Store, the premium key I purchased is no longer recognized. Why should I pay again?
+## After installing an update from Play Store, the premium key I purchased is no longer recognized.
 
 Unfortunately, there is nothing that we can do to prevent this problem, but caused by a Play Store bug, that Google has not been able or willing to fix for half a decade.  Usually it happens when there are multiple accounts on the device that have each in the past downloaded the application. In that situation, Play Store does not guarantee which user gets an update for a new version and then you may end up with the app attributed to the user that does not own the purchase, and the license is deactivated. The solution consists in installing the app again from the user account owning the purchase. Unless the problem relates to the professional licenses (sold by subscription), you can also contact support@myexpenses.mobi with the confirmation of your purchase, and we will provide you with a free promo code, that should activate the license on your second account.
 
