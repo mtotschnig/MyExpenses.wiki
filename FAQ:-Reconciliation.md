@@ -3,3 +3,4 @@ My Expenses implements the reconciliation workflow that common desktop financing
 
 ## <a name="q2"></a>Why is there no reconciliation for cash accounts?
 This process only makes sense for accounts where you receive statements like bank accounts. Hence it is not available for cash accounts. 
+The following video shows how to change the type of an account, and illustrates a simple example of a reconciliation process: https://mastodon.social/web/@myexpenses/108321614304712206
