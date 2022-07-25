@@ -17,3 +17,7 @@ There are two ways (https://mastodon.social/web/@myexpenses/107305245093266551) 
 There are two ways (https://mastodon.social/web/@myexpenses/108157424062320322) :
 1. Long-tap on the + icon on the app's main screen, and select "New split"
 1. On the transaction form, use the dropdown menu in the action bar to change from "New transaction" to "New split".
+
+## How do I setup a budget with a recurring (daily, weekly, monthly) spending limit?
+
+https://mastodon.social/web/@myexpenses/108708794522891088
