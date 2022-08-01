@@ -16,6 +16,17 @@ My Expenses can import your categories from your Grisbi file (from Settings -> I
   <Party Na="N.N." />
 </root>
 ```
+This method only supports one level of subcategories. Alternatively, create a QIF category file, which allows to import a deeper hierarchy, for example:
+```
+!Type:Cat
+NMain category A
+^
+NMain category A:Sub category A.1
+^
+NMain category A:Sub category A.1:Sub sub category A.1.1
+^
+
+``` 
 
 ## Is there a schema for the JSON export?
 From version 3.4.3:
