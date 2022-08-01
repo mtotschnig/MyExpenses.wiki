@@ -55,7 +55,13 @@ From version 3.4.3:
           "amount": {
             "type": "number"
           },
+          "category": {
+            "type": "string"
+          },
           "date": {
+            "type": "string"
+          },
+          "transferAccount": {
             "type": "string"
           },
           "methodLabel": {
@@ -81,6 +87,22 @@ From version 3.4.3:
           },
           "uuid": {
             "type": "string"
+          }
+        },
+        "dependencies": {
+          "category": {
+            "not": {
+              "required": [
+                "transferAccount"
+              ]
+            }
+          },
+          "transferAccount": {
+            "not": {
+              "required": [
+                "category"
+              ]
+            }
           }
         }
       }
