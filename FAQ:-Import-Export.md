@@ -16,4 +16,64 @@ My Expenses can import your categories from your Grisbi file (from Settings -> I
   <Party Na="N.N." />
 </root>
 ```
- 
+
+## Is there a schema for the JSON export?
+From version 3.4.3:
+```
+{
+  "$schema": "http://json-schema.org/schema#",
+  "type": "object",
+  "properties": {
+    "uuid": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "openingBalance": {
+      "type": "number"
+    },
+    "transactions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "amount": {
+            "type": "number"
+          },
+          "date": {
+            "type": "string"
+          },
+          "methodLabel": {
+            "type": "string"
+          },
+          "payee": {
+            "type": "string"
+          },
+          "pictureFileName": {
+            "type": "string"
+          },
+          "referenceNumber": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "uuid": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
+``` 
