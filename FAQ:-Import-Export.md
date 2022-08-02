@@ -77,8 +77,14 @@ From version 3.4.3:
             "type": "string"
           },
           "status": {
-            "type": "string"
-          },
+            "type": "string",
+            "enum": [
+              "UNRECONCILED",
+              "CLEARED",
+              "RECONCILED",
+              "VOID"
+            ]
+          }
           "tags": {
             "type": "array",
             "items": {
