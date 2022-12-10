@@ -14,3 +14,12 @@ My Expenses delegates configuration of more sophisticated types of recurrence to
 1. The Plan is opened with your calendar app. Click on Edit and use the calendar app's UI to configure the recurrence to your needs.
 1. Save and Hit back to return to My Expenses.
 
+## How can I add future instances of plans?
+
+By default, new instances of plans are added to the transaction list on their specific date, or a configurable number of days in advance. If you want to have them appear in the transaction list earlier, there are two ways:
+
+1. You can open the calendar view for a plan, navigate to the specific month, click on the date, and click on "Apply and save" or "Apply and save".
+2. On the "Templates and plans" screen, there is a command "Planner" that shows a list of instances for all your plans, and allows to select multiple instances, and apply all of them at once.
+
+Both procedures are illustrated in this video: https://mastodon.social/@myexpenses/109489202417354133
+
