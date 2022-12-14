@@ -84,7 +84,7 @@ From version 3.4.3:
               "RECONCILED",
               "VOID"
             ]
-          }
+          },
           "tags": {
             "type": "array",
             "items": {
