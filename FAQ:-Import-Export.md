@@ -32,87 +32,108 @@ NMain category A:Sub category A.1:Sub sub category A.1.1
 From version 3.4.3:
 ```
 {
-  "$schema": "http://json-schema.org/schema#",
-  "type": "object",
-  "properties": {
-    "uuid": {
-      "type": "string"
-    },
-    "label": {
-      "type": "string"
-    },
-    "currency": {
-      "type": "string"
-    },
-    "openingBalance": {
-      "type": "number"
-    },
-    "transactions": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "properties": {
-          "amount": {
-            "type": "number"
-          },
-          "category": {
-            "type": "string"
-          },
-          "date": {
-            "type": "string"
-          },
-          "transferAccount": {
-            "type": "string"
-          },
-          "methodLabel": {
-            "type": "string"
-          },
-          "payee": {
-            "type": "string"
-          },
-          "pictureFileName": {
-            "type": "string"
-          },
-          "referenceNumber": {
-            "type": "string"
-          },
-          "status": {
-            "type": "string",
-            "enum": [
-              "UNRECONCILED",
-              "CLEARED",
-              "RECONCILED",
-              "VOID"
-            ]
-          },
-          "tags": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Schema for My Expenses JSON exports supported by sme",
+    "oneOf": [
+        {
+            "$ref": "#/$defs/account"
+        },
+        {
             "type": "array",
             "items": {
-              "type": "string"
-            }
-          },
-          "uuid": {
-            "type": "string"
-          }
-        },
-        "dependencies": {
-          "category": {
-            "not": {
-              "required": [
-                "transferAccount"
-              ]
-            }
-          },
-          "transferAccount": {
-            "not": {
-              "required": [
-                "category"
-              ]
-            }
-          }
+                "$ref": "#/$defs/account"
+            },
+            "minItems": 1
         }
-      }
+    ],
+    "$defs": {
+        "account": {
+            "type": "object",
+            "properties": {
+                "label": {
+                    "type": "string"
+                },
+                "openingBalance": {
+                    "type": "number"
+                },
+                "uuid": {
+                    "type": "string"
+                },
+                "currency": {
+                    "type": "string"
+                },
+                "transactions": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/$defs/transaction"
+                    },
+                    "minItems": 1
+                }
+            },
+            "required": [
+                "label",
+                "openingBalance",
+                "transactions"
+            ]
+        },
+        "transaction": {
+            "title": "Transaction",
+            "type": "object",
+            "properties": {
+                "amount": {
+                    "type": "number"
+                },
+                "category": {
+                    "type": "string",
+                    "pattern": "^[^:].*[^:]$"
+                },
+                "date": {
+                    "type": "string"
+                },
+                "splits": {
+                    "type": "array",
+                    "items": {
+                        "allOf": [
+                            {
+                                "$ref": "#/$defs/transaction"
+                            },
+                            {
+                                "not": {
+                                    "type": "object",
+                                    "required": [
+                                        "splits"
+                                    ]
+                                }
+                            }
+                        ]
+                    },
+                    "minItems": 1
+                },
+                "transferAccount": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "amount",
+                "date"
+            ],
+            "dependencies": {
+                "category": {
+                    "not": {
+                        "required": [
+                            "transferAccount"
+                        ]
+                    }
+                },
+                "transferAccount": {
+                    "not": {
+                        "required": [
+                            "category"
+                        ]
+                    }
+                }
+            }
+        }
     }
-  }
 }
 ``` 
