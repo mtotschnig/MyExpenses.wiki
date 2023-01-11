@@ -33,7 +33,7 @@ From version 3.4.3:
 ```
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "title": "Schema for My Expenses JSON exports supported by sme",
+    "title": "Schema for My Expenses JSON exports",
     "oneOf": [
         {
             "$ref": "#/$defs/account"
@@ -43,24 +43,21 @@ From version 3.4.3:
             "items": {
                 "$ref": "#/$defs/account"
             },
-            "minItems": 1
+            "minItems": 2
         }
     ],
     "$defs": {
         "account": {
             "type": "object",
             "properties": {
+                "currency": {
+                    "type": "string"
+                },
                 "label": {
                     "type": "string"
                 },
                 "openingBalance": {
                     "type": "number"
-                },
-                "uuid": {
-                    "type": "string"
-                },
-                "currency": {
-                    "type": "string"
                 },
                 "transactions": {
                     "type": "array",
@@ -68,16 +65,20 @@ From version 3.4.3:
                         "$ref": "#/$defs/transaction"
                     },
                     "minItems": 1
+                },
+                "uuid": {
+                    "type": "string",
+                    "format": "uuid"
                 }
             },
             "required": [
                 "label",
                 "openingBalance",
-                "transactions"
+                "transactions",
+                "uuid"
             ]
         },
         "transaction": {
-            "title": "Transaction",
             "type": "object",
             "properties": {
                 "amount": {
@@ -87,7 +88,22 @@ From version 3.4.3:
                     "type": "string",
                     "pattern": "^[^:].*[^:]$"
                 },
+                "comment": {
+                    "type": "string"
+                },
                 "date": {
+                    "type": "string"
+                },
+                "methodLabel": {
+                    "type": "string"
+                },
+                "payee": {
+                    "type": "string"
+                },
+                "pictureFileName": {
+                    "type": "string"
+                },
+                "referenceNumber": {
                     "type": "string"
                 },
                 "splits": {
@@ -109,26 +125,80 @@ From version 3.4.3:
                     },
                     "minItems": 1
                 },
+                "status": {
+                    "type": "string",
+                    "enum": [
+                        "UNRECONCILED",
+                        "CLEARED",
+                        "RECONCILED",
+                        "VOID"
+                    ]
+                },
+                "tags": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
                 "transferAccount": {
                     "type": "string"
+                },
+                "uuid": {
+                    "type": "string",
+                    "format": "uuid"
                 }
             },
             "required": [
                 "amount",
-                "date"
+                "date",
+                "uuid"
             ],
             "dependencies": {
                 "category": {
                     "not": {
-                        "required": [
-                            "transferAccount"
+                        "anyOf": [
+                            {
+                                "required": [
+                                    "splits"
+                                ]
+                            },
+                            {
+                                "required": [
+                                    "transferAccount"
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "splits": {
+                    "not": {
+                        "anyOf": [
+                            {
+                                "required": [
+                                    "category"
+                                ]
+                            },
+                            {
+                                "required": [
+                                    "transferAccount"
+                                ]
+                            }
                         ]
                     }
                 },
                 "transferAccount": {
                     "not": {
-                        "required": [
-                            "category"
+                        "anyOf": [
+                            {
+                                "required": [
+                                    "category"
+                                ]
+                            },
+                            {
+                                "required": [
+                                    "splits"
+                                ]
+                            }
                         ]
                     }
                 }
