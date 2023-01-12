@@ -29,7 +29,7 @@ NMain category A:Sub category A.1:Sub sub category A.1.1
 ``` 
 
 ## Is there a schema for the JSON export?
-From version 3.4.3:
+Contributed by @klx0
 ```
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
