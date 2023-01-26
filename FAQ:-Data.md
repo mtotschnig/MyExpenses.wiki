@@ -25,3 +25,7 @@ If you activate the option "Share exports and backups", you have the following o
 * A mailto link (e.g. "mailto:john@my.example.com) will create a message in your email client with the given recipient, and the file as an attachment.
 * An ftp link (e.g. "ftp://login:password@my.example.org:port/my/directory/") will be handled by [SendWithFTP](https://f-droid.org/de/packages/org.totschnig.sendwithftp/) if installed on the device.
 * Since version 3.3.9, you can also use an http(s) URL representing a resource which allows PUT requests, for example a WebDAV collection URL. Username and password can also be provided as part of the URL as shown in the ftp URL example. 
+
+## How does database encryption work?
+Currently (since version 3.5.0) encryption can only be activated during first run of the app. On the second screen of the Onboarding Wizard, there is a menu labeled "Experimental" with a "Encrypt database" item. If you want to make use of this feature with existing data, you must first create a backup, and reinstall the app. If you activate Encryption on the second screen, and then on the third screen select the backup archive to restore, it will be imported into an encrypted database. 
+The passphrase is managed via Android's KeyStore and can not be extracted from the device. Consequently data will not be backed up via Androids backup service. When you create a backup from the app's settings, the database is decrypted. You can encrypt the backup archive by setting a "Passphrase for backups".
