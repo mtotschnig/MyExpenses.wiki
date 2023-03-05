@@ -145,7 +145,14 @@ Contributed by @klx0
                 },
                 "uuid": {
                     "type": "string",
-                    "format": "uuid"
+                    "oneOf": [
+                        {
+                            "format": "uuid"
+                        },
+                        {
+                            "maxLength": 0
+                        }
+                    ]
                 }
             },
             "required": [
