@@ -85,6 +85,7 @@ Contributed by @klx0
                     "type": "number"
                 },
                 "category": {
+                    "description": "E.g. 'My category:Some subcategory:Some subsubcategory', where : is used as the separator for the segments of the category tree",
                     "type": "string",
                     "pattern": "^[^:].*[^:]$"
                 },
