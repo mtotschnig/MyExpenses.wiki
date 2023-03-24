@@ -30,6 +30,8 @@ NMain category A:Sub category A.1:Sub sub category A.1.1
 
 ## Is there a schema for the JSON export?
 Contributed by @klx0
+
+Valid from v3.5.3:
 ```
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -85,9 +87,13 @@ Contributed by @klx0
                     "type": "number"
                 },
                 "category": {
-                    "description": "E.g. 'My category:Some subcategory:Some subsubcategory', where : is used as the separator for the segments of the category tree",
-                    "type": "string",
-                    "pattern": "^[^:].*[^:]$"
+                    "description": "Complete category tree for this transaction where each array item represents one segment of the category tree",
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "minLength": 1
+                    },
+                    "minItems": 1
                 },
                 "comment": {
                     "type": "string"
