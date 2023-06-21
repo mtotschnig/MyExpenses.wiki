@@ -4,7 +4,8 @@ Payment methods are defined for account types. By default, there are no payment 
 
 ## How do I add a shortcut for creating transactions to the home screen?
 
-Long-tap the app icon on the the device home screen (https://mastodon.social/web/@myexpenses/107305259148962685)
+Long-tap the app icon on the the device home screen (https://mastodon.social/web/@myexpenses/107305259148962685).
+Alternatively navigate to Settings -> Home Screen Shortcuts.
 
 ## How do I create a transfer between two accounts?
 
@@ -21,3 +22,7 @@ There are two ways (https://mastodon.social/web/@myexpenses/108157424062320322) 
 ## How do I setup a budget with a recurring (daily, weekly, monthly) spending limit?
 
 https://mastodon.social/web/@myexpenses/108708794522891088
+
+## When I create a new transaction, why is the focus on the Payee field?
+
+The Autofill feature allows to quickly create new transactions based on the last transaction for the same payee. When it is activated, focus is set on the Payee field, with the assumption, that in most cases, you would start with the Payee, in order to have the rest of the information filled in. This behavior can be switched off in the Settings: Autofill -> Set Focus on Payee .
