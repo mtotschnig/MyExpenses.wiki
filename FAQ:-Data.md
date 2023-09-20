@@ -36,4 +36,8 @@ The passphrase is managed via Android's KeyStore and can not be extracted from t
 
 ## Pros and cons of copying or linking attachments
 Starting with version 3.6.5, you can attach multiple documents to transactions (by default images and PDF files, additional MIME types can be configured in the Advanced section of the Settings).
-When you copy attachments, they will still be available if the original is deleted, but it will take up more space on the device's storage. Linking attachments has two drawbacks: 1. If the original is moved or deleted, you end up with a broken link. 2. Android has a limit on the number of permissions that an app can hold on content from other apps. This limit is 512 since Android 11, and only 128 prior to it. So if you make heavy use of this feature, you might have to switch to copying attachments.
+
+When you copy attachments, they will still be available if the original is deleted, but it will take up more space on the device's storage. Linking attachments has two drawbacks: 
+
+1. If the original is moved or deleted, you end up with a broken link.
+2. Android has a limit on the number of permissions that an app can hold on content from other apps. This limit is 512 since Android 11, and only 128 prior to it. So if you make heavy use of this feature, you might have to switch to copying attachments.
