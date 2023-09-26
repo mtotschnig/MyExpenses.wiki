@@ -14,7 +14,7 @@ The effort in maintaining this project and supporting its distribution is still 
 
 ## When trying to validate a licence key on the F-Droid version, I get "Device limit exceeded".
 
-Ideally, when you no longer need a device, or install a new ROM on it, you'd open "Settings", then select "Contribute". There you can click on the key and then "Remove" in order to unlink the device from the licence. If you no longer can do this and run into the limit of 5 devices, simply contact support@myexpenses.mobi and we will clear the devices from your licence.
+Ideally, when you no longer need a device, or install a new ROM on it, you'd open "Settings", then select "Contribute". There you can click on the key and then on "Remove" in order to unlink the device from the licence. If you no longer can do this and run into the limit of 5 devices, simply contact support@myexpenses.mobi and we will clear the devices from your licence.
 
 ## Is there a version of this project for iOS/iPhone?
 No, and there is no plan to develop one. As an Open Source project, we fit better into the Android ecosystem, which is also based on an [Open Source platform](https://source.android.com/).
