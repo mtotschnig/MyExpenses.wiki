@@ -31,7 +31,7 @@ NMain category A:Sub category A.1:Sub sub category A.1.1
 ## Is there a schema for the JSON export?
 Contributed by @klx0
 
-Valid from v3.5.3:
+Valid from v3.6.5:
 ```
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
