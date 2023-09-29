@@ -107,8 +107,11 @@ Valid from v3.5.3:
                 "payee": {
                     "type": "string"
                 },
-                "pictureFileName": {
-                    "type": "string"
+                "attachments": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
                 },
                 "referenceNumber": {
                     "type": "string"
