@@ -52,7 +52,7 @@ As of version 3.6.7, categories can be flagged as expense and/or income categori
 |neutral category |   &check;   |   &check;   |
 |transfer category|             |             |
 
-The point of these types is to determine the effect of a transaction on the sums of expenses, income and transfers, as shown in the following table:
+The point of these types is to determine the effect of a transaction on the sums of expenses, income and transfers. The following table illustrates how transactions with positive and negative amounts behave, when they are assigned to these different types:
 
 |      |expense category|income category|neutral category |transfer category|
 |:----:|:--------------:|:-------------:|:---------------:|:---------------:|
