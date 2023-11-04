@@ -65,4 +65,4 @@ The idea is to reflect following use cases:
 * You want a tax payment not be seen as an expense, but as a reduction of your income: You assign it to an income category.
 * You transfer money between two accounts, where only one is managed by My Expenses: You assign it to a transfer category.
 
-How are transactions that are not mapped to a category, accounted for? In the Settings (Data section) there is an option allowing you to decide if the "Unmapped" category is considered as neutral (as previously, and by default), or represents transfers.
+How are transactions that are not mapped to a category, accounted for? In the Settings (Data section) there is an option allowing you to decide if the "Unmapped" category is considered as neutral (as in versions prior to 3.6.7, and by default), or represents transfers.
