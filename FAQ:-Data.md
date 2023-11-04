@@ -61,7 +61,7 @@ The point of these types is to determine the effect of a transaction on the sums
 
 The idea is to reflect following use cases:
 
-* You receive a refund for a purchase you had registered previously. You assign the refund to an expense category, and it will not increase the sum income, but decrease the sum of expenses.
+* You receive a refund for a purchase you had registered previously. You assign the refund to an expense category, and it will not increase the sum of income, but decrease the sum of expenses.
 * You want a tax payment not be seen as an expense, but as a reduction of your income: You assign it to an income category.
 * You transfer money between two accounts, where only one is managed by My Expenses: You assign it to a transfer category.
 
