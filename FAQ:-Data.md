@@ -41,3 +41,28 @@ When you copy attachments, they will still be available if the original is delet
 
 1. If the original is moved or deleted, you end up with a broken link.
 2. Android has a limit on the number of permissions that an app can hold on content from other apps. This limit is 512 since Android 11, and only 128 prior to it. So if you make heavy use of this feature, you might have to switch to copying attachments.
+
+## Expense and income categories
+As of version 3.6.7, categories can be flagged as expense and/or income categories, which gives four types, dependent on the flags set:
+
+|                 |Expense Flag |Income Flag  |
+|-----------------|:-----------:|:-----------:|
+|expense category |   &check;   |             |
+|income category  |             |   &check;   |
+|neutral category |   &check;   |   &check;   |
+|transfer category|             |             |
+
+The point of these types is to determine the effect of a transaction on the sums of expenses, income and transfers, as shown in the following table:
+
+|      |expense category|income category|neutral category |transfer category|
+|:----:|:--------------:|:-------------:|:---------------:|:---------------:|
+|**+** |    -expense    |   +income     |    +income      |     +transfer   |
+|**-** |    +expense    |   -income     |    +expense     |     -transfer   |
+
+The idea is to reflect following use cases:
+
+* You receive a refund for a purchase you had registered previously. You assign the refund to an expense category, and it will not increase the sum income, but decrease the sum of expenses.
+* You want a tax payment not be seen as an expense, but as a reduction of your income: You assign it to an income category.
+* You transfer money between two accounts, where only one is managed by My Expenses: You assign it to a transfer category.
+
+How are transactions that are not mapped to a category, accounted for? In the Settings (Data section) there is an option allowing you to decide if the "Unmapped" category is considered as neutral (as previously, and by default), or represents transfers.
