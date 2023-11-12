@@ -66,3 +66,20 @@ The idea is to reflect following use cases:
 * You transfer money between two accounts, where only one is managed by My Expenses: You assign it to a transfer category.
 
 How are transactions that are not mapped to a category, accounted for? In the Settings (Data section) there is an option allowing you to decide if the "Unmapped" category is considered as neutral (as in versions prior to 3.6.7, and by default), or represents transfers.
+
+## Split transactions with income and expense parts
+Imagine you have the following split transaction:
+
+![grafik](https://github.com/mtotschnig/MyExpenses/assets/1485456/b0a40165-a675-4a08-bf31-14f20f9eed47)
+
+It represents a use case, where you hand-in a 200$ voucher at a shop, buy groceries for 100$. As a result you receive 100$ in cash. In the group header of the transaction list, this is correctly identified as 200$ income, 100$ expenses:
+
+![grafik](https://github.com/mtotschnig/MyExpenses/assets/1485456/eaa0020d-b23d-45bc-bc2e-7fbd6a81f1a3)
+
+Prior to version 3.6.7, the totals in the account list behaved differently, they only took the whole split transaction into account, which resulted in an income of 100$:
+
+![grafik](https://github.com/mtotschnig/MyExpenses/assets/1485456/9544d3fd-6789-42fb-b97c-f8cbdfb13809)
+
+This has been fixed in version 3.6.7. Now both contexts give the same information:
+
+![grafik](https://github.com/mtotschnig/MyExpenses/assets/1485456/44d47d2f-eb54-4b43-b181-9e88b82ab80e)
