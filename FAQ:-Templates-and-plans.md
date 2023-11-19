@@ -1,7 +1,9 @@
 ## How to create a recurring transaction?
 
-When you create a new transaction, in the action bar there is a checkable command labeled "Save as template". Depending on the width of the screen, it is rendered as an icon ([[images/template_plus.png]]) or in the overflow menu (opened by click on the three vertical dots). Checking it, allows to define the transaction as repeating.
-Alternatively from the main screen, by opening the "Templates and Plans" screen, you can also directly define a schedule for a repeating transaction.
+When you create a new transaction, in the action bar there is a checkable command labeled "Save as template". Depending on the width of the screen, it is rendered as an icon ([[images/template_plus.png]]) or in the overflow menu (opened by click on the three vertical dots). Checking it will define a template for the transaction, and add a Plan field to the form, which allows you to the select the type of recurrence (e.g monthly, etc.). Plans are stored in the Android platform calendar, and a new transaction will be created on the day of each instance of the plan.
+Alternatively from the main screen, by opening the "Templates and Plans" screen, you can also directly define a schedule for a repeating transaction. In this context, you can also edit existing plans and configure advanced options: 
+* Should the transaction be instantiated automatically, or be presented as a notification, from which you have the option to edit the transaction before it gets saved.
+* By setting an advance execution, the transaction will appear in the list a configurable number of days earlier.
 
 ## Where is the biweekly (bimonthly etc.) recurring payment option?
 
