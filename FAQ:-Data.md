@@ -54,16 +54,18 @@ As of version 3.6.7, categories can be flagged as expense and/or income categori
 
 The point of these types is to determine the effect of a transaction on the sums of expenses, income and transfers. The following table illustrates how transactions with positive and negative amounts behave, when they are assigned to these different types:
 
-|      |expense category|income category|neutral category |transfer category|
-|:----:|:--------------:|:-------------:|:---------------:|:---------------:|
-|**+** |    -expense    |   +income     |    +income      |     +transfer   |
-|**-** |    +expense    |   -income     |    +expense     |     -transfer   |
+|      |expense category|income category|neutral category|neutral category (aggregate)|transfer category|
+|:----:|:--------------:|:-------------:|:--------------:|:--------------------------:|:---------------:|
+|**+** |    -expense    |   +income     |    +income     |      +income/-expense      |     +transfer   |
+|**-** |    +expense    |   -income     |    +expense    |      -income/+expense      |     -transfer   |
 
 The idea is to reflect following use cases:
 
 * You receive a refund for a purchase you had registered previously. You assign the refund to an expense category, and it will not increase the sum of income, but decrease the sum of expenses.
 * You want a tax payment not be seen as an expense, but as a reduction of your income: You assign it to an income category.
 * You transfer money between two accounts, where only one is managed by My Expenses: You assign it to a transfer category.
+
+The aggregate option was (re)introduced in version 3.6.8. It is set globally on the Distribution screen, or individually for each budget. It allows to treat neutral categories as they had been treated prior to version 3.6.7.
 
 How are transactions that are not mapped to a category, accounted for? In the Settings (Data section) there is an option allowing you to decide if the "Unmapped" category is considered as neutral (as in versions prior to 3.6.7, and by default), or represents transfers.
 
