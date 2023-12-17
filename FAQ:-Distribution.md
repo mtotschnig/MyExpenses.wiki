@@ -2,11 +2,11 @@
 
 Unfortunately, there is nothing that we can do to prevent this problem, since it is caused by a Play Store bug, that Google has not been able or willing to fix for half a decade.  Usually it happens when there are multiple accounts on the device that have each in the past downloaded the application. In that situation, Play Store does not guarantee which user gets an update for a new version and then you may end up with the app attributed to the user that does not own the purchase, and the license is deactivated. The solution consists in installing the app again from the user account owning the purchase. Unless the problem relates to the professional licenses (sold by subscription), you can also contact support@myexpenses.mobi with the confirmation of your purchase, and we will provide you with a free promo code, that should activate the license on your second account.
 
-## I bought the licence key for the version distributed on Play Store, is it transferable to the version distributed on F-Droid (or the other way round)?
+## I bought the licence key for the version distributed on Play Store/Amazon AppStore/F-Droid, is it transferable to the version distributed on another store?
 
 Unfortunately, generally, it is not, for the following reasons:
-* Play Store does not allow to use payment mechanisms outside its own for selling premium functionality. Thus allowing to activate the key from F-Droid on a version downloaded from Play Store would infringe on its policy.
-* The key purchased on the Play Store version is handled by Google's Play Services and apps need to uses Google's proprietary library in order to interact with it. This library cannot be used on the version distributed on F-Droid. Even if it could, it would  not work, since it only recognizes purchases, it the app is downloaded from Play Store.
+* Google and Amazon do not allow to use payment mechanisms different from their own for selling premium functionality. Thus allowing to activate the key from another app-store on a version downloaded from Play Store or Amazon AppStore would infringe on their policy.
+* The key purchased on Play Store or Amazon AppStore is handled by proprietary libraries that cannot be used on the version distributed on F-Droid, and they would only recognizes purchases, it the app is downloaded from the respective Store, anyway.
 
 ## Why should I subscribe to the professional licence?
 
