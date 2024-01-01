@@ -85,3 +85,10 @@ Prior to version 3.6.7, the totals in the account list behaved differently, they
 This has been fixed in version 3.6.7. Now both contexts give the same information:
 
 ![grafik](https://github.com/mtotschnig/MyExpenses/assets/1485456/44d47d2f-eb54-4b43-b181-9e88b82ab80e)
+
+## Strategies for merging duplicate parties
+On the "Parties / Debts" screen, if you merge duplicate parties, you can decide to either delete the duplicates or group them together. 
+
+![grafik](https://github.com/mtotschnig/MyExpenses/assets/1485456/1b662a58-418b-4f7e-a979-60d39b918fa4)
+
+The idea of the second option is motivated by the following use case: Imagine that you import transaction data from an external source (e.g FinTS, CSV, etc.), and various spellings appear in this data for one and the same party, or the same party appears with different bank details. If you deleted these variations during a merge, they would be recreated each time, you import data from the same source. Grouping duplicates together allows you to keep all variants and bank details linked to one main entry.
