@@ -224,3 +224,16 @@ Valid from v3.6.5:
     }
 }
 ``` 
+
+## How to configure header and footer on the PDF printout?
+
+For each of the six positions (Left/Center/Right x Header/Footer) you can configure a different text, and make use of the following placeholders wrapped in {}:
+<dl>
+  <dt>date</dt>
+  <dd>the current date</dd>
+  <dt>generator</dt>
+  <dd>the localized name of the app, e.g. My Expenses for English.</dd>
+  <dt>page</dt>
+  <dd>the page number</dd>
+</dl>
+For example, "This document was printed by {generator} on {date}" might result in "This document was printed by My Expenses on 04/04/2024"
