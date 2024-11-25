@@ -1,12 +1,12 @@
 ## How to transfer data to a new device?
 
-1. On the old device, open the app, from the menu select Settings, and then select Backup.
+1. On the old device, open the app, from the menu select Settings -> Backup / Restore -> Backup.
 1. This will create a ZIP archive, that you need to copy to the new device:
    1. The easiest way to transfer the backup is to activate "Share exports and backups", before creating the backup, then you can select between any communication app, that you also use on the new device (Email, Signal, WhatsApp, etc.)
-   1. Alternatively, select "Files" (the last entry in "Export / Backup" section), then select the last backup, and then click on Share.
+   1. Alternatively, select the "Files" section in the Settings, then select the last backup, and then click on Share.
 1. On the new device, open the app. The Restore functionality can be called
     1. either from the onboarding screen (on the third page with title "Let us set up your first account", in the bottom left corner, there is an icon representing a user, that opens a menu with entry "Restore local backup file").
-    1. or, after having finished onboarding, from the menu select Settings, then select Restore (ZIP).
+    1. or, after having finished onboarding, from the menu select Settings -> Backup / Restore -> Restore.
 1. Select the file, and confirm.
 
 ## How do I delete app data? After uninstalling and re-installing the app, data seems automatically restored?
