@@ -13,7 +13,7 @@ You can install https://play.google.com/store/apps/details?id=com.urbandroid.don
 
 ## Synchronization of budgets
 
-(Since version 3.8.1)
+(Since version 3.8.2)
 
 Since the definition of budgets should change less frequently, budgets are not exported and imported automatically, but you need to trigger these operations via commands provided on the Budget screen. Budgets that are defined for a single account, can only be synced to the back-end that the account is synced with. Budgets for aggregate accounts can be synced to any back-end. In order to set it up, follow these steps:
 1. On the budget screen, from the menu, open the Synchronization item, and then select the back-end. This will write the budget's configuration including all filters and allocations to the back-end.
