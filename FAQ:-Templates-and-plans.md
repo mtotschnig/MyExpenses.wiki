@@ -21,7 +21,14 @@ My Expenses delegates configuration of more sophisticated types of recurrence to
 By default, new instances of plans are added to the transaction list on their specific date, or a configurable number of days in advance. If you want to have them appear in the transaction list earlier, there are two ways:
 
 1. You can open the calendar view for a plan, navigate to the specific month, click on the date, and click on "Apply and save" or "Apply and save".
-2. On the "Templates and plans" screen, there is a command "Planner" that shows a list of instances for all your plans, and allows to select multiple instances, and apply all of them at once.
+2. On the "Templates and plans" screen, there is a command "Planner" that shows a list of instances for all your plans. By clicking on the end date of the range in the title you can extend the range into the future. You can select multiple instances, and apply all of them at once.
 
 Both procedures are illustrated in this video: https://mastodon.social/@myexpenses/109489202417354133
+
+## How can I add past instances of plans?
+
+By default, when you create a new plan with a start date in the past, only upcoming instances will be added automatically on their specific date. In order to add past instances, you can use the same mechanism described in the previous answer:
+
+1. Open the calendar view for a plan, navigate to the specific month, click on the date, and click on "Apply and save" or "Apply and save".
+2. Use the command "Planner" and click on the start range in the title in order to extend the range into the future. You can select multiple instances, and apply all of them at once.
 
