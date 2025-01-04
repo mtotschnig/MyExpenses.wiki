@@ -7,12 +7,12 @@ Yes, in the settings, activate Share export file and leave Upload URL empty. Aft
 My Expenses can import your categories from your Grisbi file (from Settings -> Import -> Import from Grisbi). You can also import the parties (payers and payees) stored in this file. When you choose your custom file as import source, you can decide to import both parties and categories, or only categories. Parties will be used for the autocomplete function of the payer/payee field in the transaction form. If you create an XML file on your own, respect the following structure:
 ```
 <root>
-  <Category Nb="1" Na="Main category A" />
-  <Sub_category Nbc="1" Nb="1" Na="Sub category A.1" />
-  <Sub_category Nbc="1" Nb="2" Na="Sub category A.2" />
-  <Category Nb="2" Na="Main category B" />
-  <Sub_category Nbc="2" Nb="1" Na="Sub category B.1" />
-  <Sub_category Nbc="2" Nb="2" Na="Sub category B.2" />
+  <Category Nb="1" Na="Food" />
+  <Sub_category Nbc="1" Nb="1" Na="Grocery" />
+  <Sub_category Nbc="1" Nb="2" Na="Restaurant" />
+  <Category Nb="2" Na="Housing" />
+  <Sub_category Nbc="2" Nb="1" Na="Rent" />
+  <Sub_category Nbc="2" Nb="2" Na="Insurance" /> 
   <Party Na="N.N." />
 </root>
 ```
