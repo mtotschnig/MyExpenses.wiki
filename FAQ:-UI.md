@@ -26,3 +26,11 @@ https://mastodon.social/web/@myexpenses/108708794522891088
 ## When I create a new transaction, why is the focus on the Payee field?
 
 The Autofill feature allows to quickly create new transactions based on the last transaction for the same payee. When it is activated, focus is set on the Payee field, with the assumption, that in most cases, you would start with the Payee, in order to have the rest of the information filled in. This behavior can be switched off in the Settings: Autofill -> Set Focus on Payee .
+
+## How to reopen an accidentally closed account?
+
+There are two options:
+1) In the menu, there is an entry labelled with name of the account, with a sub-menu where you will find the command "Reopen".
+2) You can access the same sub-menu by long pressing on the account in the account list. 
+
+https://mastodon.social/@myexpenses/113961407086725917
