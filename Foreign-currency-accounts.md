@@ -2,7 +2,7 @@ Version 3.9.6 introduces a new handling of foreign currency accounts. These are 
 
 ### Dynamic exchange rate
 
-By default, the exchange rate set for the account is considered static and is used for calculating the equivalent amount of all transactions and the current value of the account. But if you configure the account to use dynamic exchange rates, you will be able to set a specific rate and equivalent amount for every transaction. For calculating the current value, the latest stored exchange rate is used.
+By default, the exchange rate set for the account is considered static and is used for calculating the equivalent amount of all transactions and the current value of the account. But if you configure the account to use dynamic exchange rates, you will be able to set a specific rate and equivalent amount for every transaction. For calculating the current value, the latest stored exchange rate will then be used.
 
 ![account_dynamic](https://github.com/user-attachments/assets/86cec6e6-2cd7-407d-b35b-d5d54d299669)
 
