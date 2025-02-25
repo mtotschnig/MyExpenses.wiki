@@ -18,7 +18,7 @@ The latest stored exchange rate might become outdated, if you are not entering t
 
 ![automatic_download](https://github.com/user-attachments/assets/16539a25-712f-460e-8356-30c0fa07daad)
 
-### Historic prices
+### Price history
 
 For every foreign currency used in an account with dynamic exchange rates, inspect all downloaded rates. If you manually add a rate for a specific day, it will take precedence over the downloaded rate.
 
