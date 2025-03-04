@@ -24,4 +24,12 @@ For every foreign currency used in an account with dynamic exchange rates, inspe
 
 ![historic_prices](https://github.com/user-attachments/assets/fbcd4825-10ab-4348-bf57-ed5b5408caec)
 
+### Change home currency
+
+Previously when you changed the home currency, equivalent amounts expressed in the old home currency were definitely lost, and there were no equivalent amounts for the new currency. Now My Expenses will try to calculate equivalent amounts based on stored prices (for accounts configured for dynamic exchange rates), and equivalent amounts for the old home currency stay stored in case you switch back to it later. Accounts for the old home currency often will be configured as static, since as long as the account currency is the same as the home currency, configuring them as dynamic would not be possible. For this reason, and because it might be useful also in other scenarios, equivalent amounts can be recalculated at any time via the account's context menu.
+
+![home_currency](https://github.com/user-attachments/assets/e2db34a8-572a-4b54-8f10-bc43a3c9e57c)
+![recaluate](https://github.com/user-attachments/assets/5de629b1-d51c-4e6b-8012-5bddefaf1604)
+
+
 Thanks to Erzat Jidebaev for sharing his ideas which inspired this new functionality.
