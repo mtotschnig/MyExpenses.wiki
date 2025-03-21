@@ -227,7 +227,7 @@ Valid from v3.6.5:
 
 ## How to configure header and footer on the PDF printout?
 
-(Since version 3.8.1)
+Navigate to Settings -> Features -> Print
 
 For each of the six positions (Left/Center/Right x Header/Footer) you can configure a different text, and make use of the following placeholders wrapped in {}:
 <dl>
