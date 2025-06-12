@@ -92,3 +92,10 @@ On the "Parties / Debts" screen, if you merge duplicate parties, you can decide 
 ![grafik](https://github.com/mtotschnig/MyExpenses/assets/1485456/1b662a58-418b-4f7e-a979-60d39b918fa4)
 
 The idea of the second option is motivated by the following use case: Imagine that you import transaction data from an external source (e.g FinTS, CSV, etc.), and various spellings appear in this data for one and the same party, or the same party appears with different bank details. If you deleted these variations during a merge, they would be recreated each time, you import data from the same source. Grouping duplicates together allows you to keep all variants and bank details linked to one main entry.
+
+## How to configure the source for picture attachments?
+
+By default, on Android 11 and higher, when you attach a picture to a transaction, the pre-installed system camera app will be used. This is due to  [OS restrictions](https://commonsware.com/blog/2020/08/16/action-image-capture-android-r.html). Under Settings -> Advanced -> Take picture, there are 2 options to configure this behavior:
+
+1. If you switch on "Select source", you will be able to pick a picture from the Gallery in addition to taking a picture with the camera.
+2. "Camera app" allows you to configure an alternative camera app. Since the OS does not allow the app to query which camera apps are available, you need to provide the package name, e.g. "net.sourceforge.opencamera" for OpenCamera.
