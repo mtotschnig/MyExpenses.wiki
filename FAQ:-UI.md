@@ -34,3 +34,11 @@ There are two options:
 2) You can access the same sub-menu by long pressing on the account in the account list. 
 
 https://mastodon.social/@myexpenses/113961407086725917
+
+## Why are some expenses shown in green, some income shown as red?
+
+As explained [here](https://github.com/mtotschnig/MyExpenses/wiki/FAQ:-Data#expense-and-income-categories), a transaction with a positive amount (credit), that is mapped to an expense category, changes the sum of your expenses, a transaction with a negative amount (debit), that is mapped to an income category, changes the sum of your income. In order to make this clear, amounts are shown by default in the color of the type of their category. This can be changed in the Settings (User Interface -> Transaction list -> Advanced -> Colors for amounts)
+
+![grafik](https://github.com/user-attachments/assets/4fb0fce2-dd0e-4517-b3c7-a7e6d3e045a8)
+
+With the option "Debit / Credit", the color will always be based on the amount, even for transfers, otherwise transfer amounts are shown in purple.
