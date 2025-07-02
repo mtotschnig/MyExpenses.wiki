@@ -35,7 +35,7 @@ There are two options:
 
 https://mastodon.social/@myexpenses/113961407086725917
 
-## How to edit name, opening balance of an existing account?
+## How to edit name (or opening balance, color, ...) of an existing account?
 
 There are two options:
 1) In the menu, there is an entry labelled with name of the account, with a sub-menu where you will find the command "Edit".
