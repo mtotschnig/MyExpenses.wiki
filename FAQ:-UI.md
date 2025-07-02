@@ -35,6 +35,12 @@ There are two options:
 
 https://mastodon.social/@myexpenses/113961407086725917
 
+## How to edit name, opening balance of an existing account?
+
+There are two options:
+1) In the menu, there is an entry labelled with name of the account, with a sub-menu where you will find the command "Edit".
+2) You can access the same sub-menu by long pressing on the account in the account list. 
+
 ## Why are some expenses shown in green, some income shown as red?
 
 As explained [here](https://github.com/mtotschnig/MyExpenses/wiki/FAQ:-Data#expense-and-income-categories), a transaction with a positive amount (credit), that is mapped to an expense category, changes the sum of your expenses, a transaction with a negative amount (debit), that is mapped to an income category, changes the sum of your income. In order to make this clear, amounts are shown by default in the color of the type of their category. This can be changed in the Settings (User Interface -> Transaction list -> Advanced -> Colors for amounts)
