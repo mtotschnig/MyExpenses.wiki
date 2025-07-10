@@ -65,7 +65,7 @@ The idea is to reflect following use cases:
 * You want a tax payment not be seen as an expense, but as a reduction of your income: You assign it to an income category.
 * You transfer money between two accounts, where only one is managed by My Expenses: You assign it to a transfer category.
 
-The aggregate option was (re)introduced in version 3.6.8. It is set globally on the Distribution screen, or individually for each budget. It allows to treat neutral categories as they had been treated prior to version 3.6.7.
+The aggregate option is set globally on the Distribution screen, or individually for each budget. When it is set, a transaction mapped to a neutral category will affect the calculation of income or expense sums, independent of it being positive or negative. In other words, it behaves like an expense category for the calculation of the expense sum, and like an income category for the calculation of the income sum.
 
 How are transactions that are not mapped to a category, accounted for? In the Settings (Data section) there is an option allowing you to decide if the "Unmapped" category is considered as neutral (as in versions prior to 3.6.7, and by default), or represents transfers.
 
