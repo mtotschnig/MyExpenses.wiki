@@ -69,6 +69,8 @@ The aggregate option is set globally on the Distribution screen, or individually
 
 How are transactions that are not mapped to a category, accounted for? In the Settings (Data section) there is an option allowing you to decide if the "Unmapped" category is considered as neutral (as in versions prior to 3.6.7, and by default), or represents transfers.
 
+By default, amounts are shown in red or green based on the category type, which might seem confusing, but helps understand the sums for expenses and income, but this can be configured as explained [here](https://github.com/mtotschnig/MyExpenses/wiki/FAQ:-UI#why-are-some-expenses-shown-in-green-some-income-shown-as-red).
+
 ## Split transactions with income and expense parts
 Imagine you have the following split transaction:
 
