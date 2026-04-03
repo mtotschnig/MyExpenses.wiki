@@ -29,11 +29,7 @@ The Autofill feature allows to quickly create new transactions based on the last
 
 ## How to reopen an accidentally closed account?
 
-There are two options:
-1) In the menu, there is an entry labelled with name of the account, with a sub-menu where you will find the command "Reopen".
-2) You can access the same sub-menu by long pressing on the account in the account list. 
-
-https://mastodon.social/@myexpenses/113961407086725917
+On the Accounts Screen (V2), at the end of each entry, you will find a menu (three vertical dots). This menu has an entry "Reopen".
 
 ## How to edit name (or opening balance, color, ...) of an existing account?
 
