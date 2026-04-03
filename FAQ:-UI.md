@@ -49,6 +49,6 @@ As explained [here](https://github.com/mtotschnig/MyExpenses/wiki/FAQ:-Data#expe
 
 With the option "Debit / Credit", the color will always be based on the amount, even for transfers, otherwise transfer amounts are shown in purple.
 
-## How to access an inactive account (V2)?
+## How to access an inactive account?
 
-On the Accounts Screen, open the Data menu (icon {}), and select Flags. You can either change the visibility of all Inactive accounts by clicking on the Show icon or from the overflow menu (three vertical dots), select the "Select" command. Unchecking an inactive account on this list will make it visible again. Alternatively, you can also select Grouping -> Flag from the Options menu. When the account is grouped by flag, all flags and all accounts are shown.
+On the Accounts Screen (V2), open the Data menu (icon {}), and select Flags. You can either change the visibility of all Inactive accounts by clicking on the Show icon or from the overflow menu (three vertical dots), select the "Select" command. Unchecking an inactive account on this list will make it visible again. Alternatively, you can also select Grouping -> Flag from the Options menu. When the account is grouped by flag, all flags and all accounts are shown.
