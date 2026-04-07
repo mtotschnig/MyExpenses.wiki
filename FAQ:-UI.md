@@ -48,3 +48,12 @@ With the option "Debit / Credit", the color will always be based on the amount, 
 ## How to access an inactive account?
 
 On the Accounts Screen (V2), open the Data menu (icon {}), and select Flags. You can either change the visibility of all Inactive accounts by clicking on the Show icon or from the overflow menu (three vertical dots), select the "Select" command. Unchecking an inactive account on this list will make it visible again. Alternatively, you can also select Grouping -> Flag from the Options menu. When the account is grouped by flag, all flags and all accounts are shown.
+
+## The bottom navigation bar and floating action button in the new V2 interface take up too much space on my phone. How can I configure a different user experience?
+
+Both can be adjusted in the Settings, section "User interface".
+
+**Switch to a Navigation Rail**: Navigate to "Menu" -> "Main navigation" and select "Left". This will hide the navigation, and you access it via a "hamburger" menu icon, maximizing your workspace.
+
+**Use a Compact FAB**: Navigate to "Transaction list", "Advanced" -> "Floating Action Button Style" and select "Compact". This reduces the size of the button, keeps the primary action (like creating a new transaction) easily accessible, and opens the full menu on long press (tap and hold).
+
