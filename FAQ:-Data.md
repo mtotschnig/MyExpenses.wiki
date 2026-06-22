@@ -105,4 +105,4 @@ By default, on Android 11 and higher, when you attach a picture to a transaction
 ## How to make an inactive account visible again?
 V1: From the Navigation Drawer, open Manage Accounts, then Flags. 
 V2: Open the Data menu ({} icon top right), then Flags.
-Then you can either click on the Visibility icon for the Inactive flag, or open the More options menu for the flag (three vertical dots) and then click on Select. Then you unselect the accounts, that you want to make active again.
+Then you can either click on the Visibility icon for the Inactive flag, or open the More options menu for the flag (three vertical dots) and then click on Select. Then you deselect the accounts, that you want to make active again.
