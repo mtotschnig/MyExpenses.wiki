@@ -103,4 +103,6 @@ By default, on Android 11 and higher, when you attach a picture to a transaction
 2. "Camera app" allows you to configure an alternative camera app. Since the OS does not allow the app to query which camera apps are available, you need to provide the package name, e.g. "net.sourceforge.opencamera" for OpenCamera.
 
 ## How to make an inactive account visible again?
-From the Navigation Drawer, open Manage Accounts, then Flags. Then you can either click on the Visibility icon for the Inactive flag, or open the More options menu for the flag (three vertical dots) and then click on Select. Then you unselect the accounts, that you want to make active again.
+V1: From the Navigation Drawer, open Manage Accounts, then Flags. 
+V2: Open the Data menu ({} icon top right), then Flags.
+Then you can either click on the Visibility icon for the Inactive flag, or open the More options menu for the flag (three vertical dots) and then click on Select. Then you unselect the accounts, that you want to make active again.
