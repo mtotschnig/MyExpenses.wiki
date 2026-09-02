@@ -19,3 +19,25 @@ Since the definition of budgets should change less frequently, budgets are not e
 1. On the budget screen, from the menu, open the Synchronization item, and then select the back-end. This will write the budget's configuration including all filters and allocations to the back-end.
 2. From then on, the Synchronization command, will have a sub-menu with an Export and an Import item, which will write to or read from the back-end.
 3. In order to initially import the budget on a second device where the same back-end is added, you will find an Import entry on the Budget List screen. Selecting the back-end, will present you with the list of all budgets that can be imported from there.
+
+## How does mutual TLS (mTLS) make WebDAV sync more secure?
+
+(Contributed by Carlson Büth)
+
+Standard TLS only proves the server's identity to your device. Mutual TLS adds the reverse: your device proves its identity to the server using a client certificate. This means:
+- Even if someone knows your WebDAV username and (app-/)password, they cannot sync without a valid, trusted client certificate
+- You can keep your WebDAV server exposed to the internet without relying solely on password authentication
+- My Expenses handles this transparently: select your certificate once from the Android KeyChain, and all sync operations use it automatically
+
+### Setup
+1. Install your client certificate on your Android device (Settings → Security → Install from storage, or via your organization's MDM)
+2. In My Expenses, go to *Settings → Synchronization → WebDAV*
+3. Enter URL, username, and password as usual
+4. Tap *"Select certificate"* under *"Client certificate (mTLS)"* and choose from the Android KeyChain
+5. The certificate alias is stored per account and can be changed or removed anytime
+
+### Technical details
+- SSL socket factories are cached per certificate alias for connection reuse and fast sync
+- HTTP/1.1 is used instead of HTTP/2 when mTLS is active (HTTP/2 has limited client certificate support)
+- If PUT requests time out, the app verifies success via HEAD before retrying
+- Automatic fallback from Class 2 to Class 1 (lock file) locking if the server doesn't support LOCK requests
