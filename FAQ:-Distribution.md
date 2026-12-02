@@ -18,3 +18,22 @@ Ideally, when you no longer need a device, or install a new ROM on it, you'd ope
 
 ## Is there a version of this project for iOS/iPhone?
 No, and there is no plan to develop one. As an Open Source project, we fit better into the Android ecosystem, which is also based on an [Open Source platform](https://source.android.com/).
+
+## Licence validation fails with "Unable to resolve host ..."
+
+##### Symptom
+When attempting to validate your licence key, the app displays the following error message:
+> `Unable to resolve host "licencedb.myexpenses.mobi": No address associated with hostname`
+
+##### Cause
+This issue occurs primarily on **GrapheneOS** (or other privacy-focused Android ROMs). GrapheneOS features a dedicated per-app **Network permission** switch. If this permission is toggled off or not granted by default, My Expenses is blocked from making internet connections, preventing it from contacting the licence validation server (`licencedb.myexpenses.mobi`).
+
+##### Solution
+To grant Network permission to My Expenses on GrapheneOS:
+
+1. Open Android **Settings** on your device.
+2. Go to **Apps** → **All apps** (or **See all apps**).
+3. Select **My Expenses**.
+4. Tap **Permissions**.
+5. Select **Network** and set it to **Allowed** (or toggle the **Network** permission switch **ON**).
+6. Re-open **My Expenses** and try validating your licence again.
