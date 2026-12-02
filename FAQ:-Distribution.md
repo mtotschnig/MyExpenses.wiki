@@ -19,7 +19,7 @@ Ideally, when you no longer need a device, or install a new ROM on it, you'd ope
 ## Is there a version of this project for iOS/iPhone?
 No, and there is no plan to develop one. As an Open Source project, we fit better into the Android ecosystem, which is also based on an [Open Source platform](https://source.android.com/).
 
-## Licence validation fails with "Unable to resolve host ..."
+## Licence validation fails with "Unable to resolve host"
 
 **Symptom**: When attempting to validate your licence key, the app displays the following error message:
 > `Unable to resolve host "licencedb.myexpenses.mobi": No address associated with hostname`
