@@ -21,15 +21,12 @@ No, and there is no plan to develop one. As an Open Source project, we fit bette
 
 ## Licence validation fails with "Unable to resolve host ..."
 
-##### Symptom
-When attempting to validate your licence key, the app displays the following error message:
+**Symptom**: When attempting to validate your licence key, the app displays the following error message:
 > `Unable to resolve host "licencedb.myexpenses.mobi": No address associated with hostname`
 
-##### Cause
-This issue occurs primarily on **GrapheneOS** (or other privacy-focused Android ROMs). GrapheneOS features a dedicated per-app **Network permission** switch. If this permission is toggled off or not granted by default, My Expenses is blocked from making internet connections, preventing it from contacting the licence validation server (`licencedb.myexpenses.mobi`).
+**Cause**: This issue occurs primarily on **GrapheneOS** (or other privacy-focused Android ROMs). GrapheneOS features a dedicated per-app **Network permission** switch. If this permission is toggled off or not granted by default, My Expenses is blocked from making internet connections, preventing it from contacting the licence validation server (`licencedb.myexpenses.mobi`).
 
-##### Solution
-To grant Network permission to My Expenses on GrapheneOS:
+**Solution**: To grant Network permission to My Expenses on GrapheneOS:
 
 1. Open Android **Settings** on your device.
 2. Go to **Apps** → **All apps** (or **See all apps**).
